@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/LoginFragment">
+
+    <fragment
+        android:id="@+id/LoginFragment"
+        android:name="CheungHoiSHuen.comp2000.myapplication.LoginFragment"
+        android:label="@string/login_fragment_label"
+        tools:layout="@layout/fragment_login">
+
+        <action
+            android:id="@+id/action_LoginFragment_to_CalendarFragment"
+            app:destination="@id/CalendarFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/CalendarFragment"
+        android:name="CheungHoiSHuen.comp2000.myapplication.CalendarFragment"
+        android:label="@string/calendar_fragment_label"
+        tools:layout="@layout/fragment_calendar">
+
+        <action
+            android:id="@+id/action_CalendarFragment_to_ExploreRoomsFragment"
+            app:destination="@id/ExploreRoomsFragment" />
+
+        <action
+            android:id="@+id/action_CalendarFragment_to_RequestFragment"
+            app:destination="@id/RequestFragment" />
+
+        <action
+            android:id="@+id/action_CalendarFragment_to_OccupiedRoomFragment"
+            app:destination="@id/OccupiedRoomFragment" />
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/ExploreRoomsFragment"
+        android:name="CheungHoiSHuen.comp2000.myapplication.ExploreRoomsFragment"
+        android:label="@string/explore_rooms_fragment_label"
+        tools:layout="@layout/fragment_explore_rooms">
+
+        <action
+            android:id="@+id/action_ExploreRoomsFragment_to_OccupiedRoomFragment"
+            app:destination="@id/OccupiedRoomFragment" />
+        <action
+            android:id="@+id/action_ExploreRoomsFragment_to_RequestFragment"
+            app:destination="@id/RequestFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/OccupiedRoomFragment"
+        android:name="CheungHoiSHuen.comp2000.myapplication.OccupiedRoomFragment"
+        android:label="@string/occupied_room_fragment_label"
+        tools:layout="@layout/fragment_occupied_room">
+
+        <action
+            android:id="@+id/action_OccupiedRoomFragment_to_ExploreRoomsFragment"
+            app:destination="@id/ExploreRoomsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/RequestFragment"
+        android:name="CheungHoiSHuen.comp2000.myapplication.RequestFragment"
+        android:label="@string/request_fragment_label"
+        tools:layout="@layout/fragment_request">
+        <action
+            android:id="@+id/action_RequestFragment_to_RequestFeedbackFragment"
+            app:destination="@id/RequestFeedbackFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/RequestFeedbackFragment"
+        android:name="CheungHoiSHuen.comp2000.myapplication.RequestFeedbackFragment"
+        android:label="@string/request_feedback_fragment_label"
+        tools:layout="@layout/fragment_request_feedback">
+
+        <action
+            android:id="@+id/action_RequestFeedbackFragment_to_MyBookingsFragment"
+            app:destination="@id/MyBookingsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/MyBookingsFragment"
+        android:name="CheungHoiSHuen.comp2000.myapplication.MyBookingsFragment"
+        android:label="@string/mybookings_fragment_label"
+        tools:layout="@layout/fragment_mybookings">
+
+        <action
+            android:id="@+id/action_MyBookingsFragment_to_CancelFragment"
+            app:destination="@id/CancelFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/CancelFragment"
+        android:name="CheungHoiSHuen.comp2000.myapplication.CancelFragment"
+        android:label="@string/cancel_fragment_label"
+        tools:layout="@layout/fragment_cancel">
+
+        <action
+            android:id="@+id/action_CancelFragment_to_MyBookings2Fragment"
+            app:destination="@id/MyBookings2Fragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/MyBookings2Fragment"
+        android:name="CheungHoiSHuen.comp2000.myapplication.MyBookings2Fragment"
+        android:label="@string/my_bookings_2_fragment_label"
+        tools:layout="@layout/fragment_my_bookings_2">
+    </fragment>
+
+    <fragment
+        android:id="@+id/ApprovalFragment"
+        android:name="CheungHoiSHuen.comp2000.myapplication.ApprovalFragment"
+        android:label="@string/approval_fragment_label"
+        tools:layout="@layout/fragment_approval">
+        <action
+            android:id="@+id/action_ApprovalFragment_to_ApprovalFeedbackFragment"
+            app:destination="@id/ApprovalFeedbackFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/Approval2Fragment"
+        android:name="CheungHoiSHuen.comp2000.myapplication.Approval2Fragment"
+        android:label="@string/approval_2_fragment_label"
+        tools:layout="@layout/fragment_approval_2">
+        <action
+            android:id="@+id/action_Approval2Fragment_to_ApprovalRejectFragment"
+            app:destination="@id/ApprovalRejectFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/ApprovalRejectFragment"
+        android:name="CheungHoiSHuen.comp2000.myapplication.ApprovalRejectFragment"
+        android:label="@string/approval_reject_fragment_label"
+        tools:layout="@layout/fragment_approval_reject">
+        <action
+            android:id="@+id/action_ApprovalRejectFragment_to_Approval0Fragment"
+            app:destination="@id/Approval0Fragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/Approval0Fragment"
+        android:name="CheungHoiSHuen.comp2000.myapplication.Approval0Fragment"
+        android:label="@string/approval_0_fragment_label"
+        tools:layout="@layout/fragment_approval_0">
+    </fragment>
+
+    <fragment
+        android:id="@+id/ApprovalFeedbackFragment"
+        android:name="CheungHoiSHuen.comp2000.myapplication.ApprovalFeedbackFragment"
+        android:label="@string/approval_feedback_fragment_label"
+        tools:layout="@layout/fragment_approval_feedback">
+        <action
+            android:id="@+id/action_ApprovalFeedbackFragment_to_Approval2Fragment"
+            app:destination="@id/Approval2Fragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/ProfileFragment"
+        android:name="CheungHoiSHuen.comp2000.myapplication.ProfileFragment"
+        android:label="@string/profile_fragment_label"
+        tools:layout="@layout/fragment_profile">
+
+        <action
+            android:id="@+id/action_ProfileFragment_to_LoginFragment"
+            app:destination="@id/LoginFragment" />
+    </fragment>
+
+
+
+
+</navigation>

@@ -1,0 +1,26 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:context="CheungHoiSHuen.comp2000.myapplication.MainActivity">
+
+    <item
+        android:id="@+id/ExploreRoomsFragment"
+        android:title="@string/menu_rooms" />
+
+    <item
+        android:id="@+id/CalendarFragment"
+        android:title="@string/menu_calendar" />
+
+    <item
+        android:id="@+id/MyBookingsFragment"
+        android:title="@string/menu_bookings" />
+
+    <item
+        android:id="@+id/ApprovalFragment"
+        android:title="@string/menu_approvals" />
+
+    <item
+        android:id="@+id/ProfileFragment"
+        android:title="@string/menu_profile" />
+
+</menu>
