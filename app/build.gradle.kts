@@ -5,12 +5,12 @@ plugins {
 android {
     namespace = "CheungHoiSHuen.comp2000.myapplication"
     compileSdk {
-        version = release(37)
+        version = release(36)
     }
 
     defaultConfig {
         applicationId = "CheungHoiSHuen.comp2000.myapplication"
-        minSdk = 37
+        minSdk = 36
         targetSdk = 37
         versionCode = 1
         versionName = "1.0"
