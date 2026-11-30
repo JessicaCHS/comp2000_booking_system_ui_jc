@@ -31,15 +31,18 @@ public class ExploreRoomsFragment extends Fragment {
     public void onViewCreated(@NonNull View view, Bundle savedInstanceState) {
             super.onViewCreated(view, savedInstanceState);
 
+        if (binding.btnRmToRequest !=null) {
             binding.btnRmToRequest.setOnClickListener(v ->
                     NavHostFragment.findNavController(ExploreRoomsFragment.this)
                             .navigate(R.id.action_ExploreRoomsFragment_to_RequestFragment)
             );
-
-        binding.btnRmToDetails.setOnClickListener(v ->
-                NavHostFragment.findNavController(ExploreRoomsFragment.this)
-                        .navigate(R.id.action_ExploreRoomsFragment_to_OccupiedRoomFragment)
-        );
+        }
+        if (binding.btnRmToDetails !=null) {
+            binding.btnRmToDetails.setOnClickListener(v ->
+                    NavHostFragment.findNavController(ExploreRoomsFragment.this)
+                            .navigate(R.id.action_ExploreRoomsFragment_to_OccupiedRoomFragment)
+            );
+        }
         }
 
         @Override

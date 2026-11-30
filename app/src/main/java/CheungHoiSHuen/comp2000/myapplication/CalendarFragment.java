@@ -29,20 +29,24 @@ public class CalendarFragment extends Fragment {
     public void onViewCreated(@NonNull View view, Bundle savedInstanceState) {
         super.onViewCreated(view, savedInstanceState);
 
-        binding.btnFindAvailableRoom.setOnClickListener(v ->
-                NavHostFragment.findNavController(CalendarFragment.this)
-                        .navigate(R.id.action_CalendarFragment_to_ExploreRoomsFragment)
-        );
-
-        binding.btnRoomA.setOnClickListener(v ->
-                NavHostFragment.findNavController(CalendarFragment.this)
-                        .navigate(R.id.action_CalendarFragment_to_RequestFragment)
-        );
-
-        binding.btnRoomB.setOnClickListener(v ->
-                NavHostFragment.findNavController(CalendarFragment.this)
-                        .navigate(R.id.action_CalendarFragment_to_OccupiedRoomFragment)
-        );
+        if (binding.btnFindAvailableRoom != null) {
+            binding.btnFindAvailableRoom.setOnClickListener(v ->
+                    NavHostFragment.findNavController(CalendarFragment.this)
+                            .navigate(R.id.action_CalendarFragment_to_ExploreRoomsFragment)
+            );
+        }
+        if (binding.btnRoomA != null) {
+            binding.btnRoomA.setOnClickListener(v ->
+                    NavHostFragment.findNavController(CalendarFragment.this)
+                            .navigate(R.id.action_CalendarFragment_to_RequestFragment)
+            );
+        }
+        if (binding.btnRoomB != null) {
+            binding.btnRoomB.setOnClickListener(v ->
+                    NavHostFragment.findNavController(CalendarFragment.this)
+                            .navigate(R.id.action_CalendarFragment_to_OccupiedRoomFragment)
+            );
+        }
     }
 
     @Override
